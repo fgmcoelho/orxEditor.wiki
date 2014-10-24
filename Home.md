@@ -19,8 +19,8 @@ The idea of this project is creating a scene editor that exports scenes to ini f
 - Scene editor that allows undo and redo for operations (Done).
 - Scene editor that allows fill operations (Not started).
 - Collision editor that allows to add/remove flags easily (Done).
-- Collision editor that allows to visually edit the collision forms (Partial).
-- Collision editor that allows to edit multiples objects at once (Partial).
+- Collision editor that allows to visually edit the collision forms (Done).
+- Collision editor that allows to edit multiples objects at once (Done).
 - Layer editor that allows to add/remove flags easily (Not started).
 - Layer editor that allows to edit multiple objects at once (Not started).
 - Resource manager that allows to create multiple objects from a single sprite (Partial).
