@@ -24,7 +24,7 @@ The idea of this project is creating a scene editor that exports scenes to ini f
 - Collision editor that allows to edit multiples objects at once (Done).
 - Layer editor that allows to add/remove layer groups easily (Done).
 - Layer editor that allows to edit multiple objects at once (Done).
-- Resource manager that allows to create multiple objects from a single sprite (Nearly done.).
+- Resource manager that allows to create multiple objects from a single sprite (Done).
 - File manager that allows to save, load and export scenes (Partial).
 
 More features to come, but those should give an idea of the project current status.
