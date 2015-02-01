@@ -5,7 +5,7 @@ containing the atlas of your assets.
 
 When you open the editor, you can see the assets on the left menu, if you double click on and assert (red rectangle), the lower menu will show you information about the asset and display a button "Load" (blue rectangle). Clicking the button will take you to the resource manager.
 
-![](https://drive.google.com/open?id=0B0UdeUM9pB-nOE85UnBKdGo3aFE)
+![](images/resourcemanager1.png)
 
 The resource manager is a new screen with three areas. On the left side there is the partition method, on the
 center there is the asset display and on the right part there is the list of parts of the image you already
