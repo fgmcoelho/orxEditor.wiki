@@ -16,6 +16,11 @@ In the size mode you can enter four attributes: size on x, size on y, skip on x 
 In The divisions mode you can enter two attributes division on x and on divisions on y. Those attributes will determine how many columns and rows - respectively - the grid is going to have. 
 After you determined the attributes of your grid, click the "Split" button.
 
-Once the grid is defined, will be able to create a selection. In the context of this tutorial we define a selection as a set of tiles that you can use to create one or many objects.
-
 ![](images/resourcemanager3.png)
+
+Once the grid is defined, will be able to create a selection. In the context of this tutorial we define a selection as a set of tiles that you can use to create one or many objects.
+You can create a selection by clicking and holding the mouse over a tile (this will change the color of the tile in the grid to red) and then dragging the mouse until the final tile. Repeating the process will remove the former selection and create a new one.
+You can then use the buttons "Add parts" to add each tile of the selection as a drawable graphic on the scene editor or "Add as one" to add the whole selection as drawable graphic. Please keep in mind that you can't add the same selection twice.
+The added graphics are listed in the right part of the screen. You can click the description of the graphic and click the "Remove" button to remove it or the "Show" button to display it in the image (this will clear the current grid graphic), this feature is also available by double clicking a descriptor. Finally, you can use the "Clear" button to remove all the graphics.
+
+To finish the edition of the current asset, you can click on the "Done", this will change the right menu and offer you the option of removing the asset from the list (this is very useful when you have a sprite sheet, since you want only the invdividual sprites to show). This option is not available if you haven't filtered at least one sprite from the asset. Click on "Done" again to close the assets editor and return to the main screen with your changes already updated.
