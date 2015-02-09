@@ -1,4 +1,4 @@
-Introduction:
+### Introduction:
 
 The editor tries to keep some consistency between its multiple UI elements. There are quite a few patterns that you should be able to recognize:
 - Scrolled menus: whenever there is a list or a graphic that may not fit the screen the editor will use a scrolled menu. You can scroll in the menus by using the mouse wheel to move in the Y axis, if you hold shift the menu will scroll on the X axis. If no object of the menu may be dragged, then you can also use the drag movement to scroll.
@@ -7,7 +7,7 @@ The editor tries to keep some consistency between its multiple UI elements. Ther
 
 - Text input fields: whenever a screen has multiple text input fields, you can navigate through them by using the TAB key. When a screen has a single text input field, pressing ENTER will submit the data.
 
-Basic UI:
+### Basic UI:
 
 Opening the program will show you the starting UI:
 
