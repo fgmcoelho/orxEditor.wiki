@@ -1,10 +1,10 @@
-About:
+### About:
 
 OrxEditor is an WYSIWYG scene editor that allows you to create complex scenes and export them to an Orx Engine friendly format.
 
 This is a very primitive version, so it will probably have some bugs and limitations that will be fixed as the editor evolves.
 
-Current features:
+### Current features:
 - Visual editor that allows visual object placement, including multiple objects.
 - Undo and redo feature (Scene edition only).
 - Collision flag editor that allows you to add, remove and set flags.
@@ -13,7 +13,7 @@ Current features:
 - Resource manager that allows you to create atlas for your sprites.
 - File manager that allows you to save, load and export scenes.
 
-Current limitations*:
+### Current limitations*:
 - You can not delete the "Default" camera group.
 - The editor allows you to create non convex mesh, but they won't work properly.
 - The option to export a color to alpha is not implemented yet.
@@ -23,5 +23,5 @@ Current limitations*:
 
 * The editor will respect Orx' limits such as objects having at most eight collision parts, sixteen collision flags, eight points on a mesh and sixteen camera groups (since you can't remove the default group that will allow you to create 15 custom groups).
 
-Current roadmap:
+### Current roadmap:
 With the first alpha release, the commits will focus on fixing bugs and on creating a better UI.
