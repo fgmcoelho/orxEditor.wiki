@@ -1,4 +1,4 @@
-Installing:
+### Installing:
 
 1. Install Python.
 2. Install Kivy (http://kivy.org/#download). The editor was developed and tested using Kivy 1.8, so it is highly advisable that you use this version.
