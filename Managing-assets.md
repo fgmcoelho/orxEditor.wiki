@@ -1,7 +1,6 @@
 ### Managing assets:
 
-To load more assets on the editor, place them in the 'tiles' folder. The files on the opf format are ini files
-containing the atlas of your assets.
+To load more assets on the editor, place them in the 'tiles' folder (currently only PNG files are supported). The files on the opf format are ini files containing the atlas of your assets.
 
 When you open the editor, you can see the assets on the left menu, if you double click on an asset (red rectangle), the lower menu will show you information about that asset and display a "Load" button (blue rectangle). Clicking the button will take you to the resource manager.
 
