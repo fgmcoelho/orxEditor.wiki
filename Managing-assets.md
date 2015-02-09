@@ -1,4 +1,4 @@
-Managing assets:
+### Managing assets:
 
 To load more assets on the editor, place them in the 'tiles' folder. The files on the opf format are ini files
 containing the atlas of your assets.
