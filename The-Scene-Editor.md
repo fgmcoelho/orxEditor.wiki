@@ -29,8 +29,9 @@ The operation are the following:
 | Align to grid | q | q |
 | Remove object | delete | delete |
 
-* Those operations are not reversable (more on undo and redo ahead).
-** You can't scale multiple objects at once. Also, if an scale would place the object outside the scene, it will move the object to fit the scene (or fail, if the object would be bigger than the scene itself).
+\* Those operations are not reversable (more on undo and redo ahead).
+
+\*\* You can't scale multiple objects at once. Also, if an scale would place the object outside the scene, it will move the object to fit the scene (or fail, if the object would be bigger than the scene itself).
 
 There are also some operations that do not require a selection:
 
