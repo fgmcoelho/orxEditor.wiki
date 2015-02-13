@@ -12,7 +12,7 @@ Operating the Scene Editor:
 Once your rendered object is created you can perform the following operations:
 
 | Operation | Single object | Multiple objects  |
-|-|-|
+|----|----|----|
 | Select | Left click | Ctrl + left click | 
 | Unselect single | Double left click | Ctrl + double left click |
 | Unselect all | e | e |
