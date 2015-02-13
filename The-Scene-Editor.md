@@ -9,13 +9,14 @@ The second method is to set a shortcut. In order to set a shortcut you need to d
 
 Operating the Scene Editor:
 
-Once your rendered object is created you can perform the following operations:
+Once your rendered object is created you can apply various operations on it. It is important to notice that you can select multiple objects and operate on all of them at once. Another important point is that the editor will not let you place or create objects outside the scene limits, if an operation (such as copy) would place an object ouside the scene, it will fail.
+The operation are the following:
 
 | Operation | Single object | Multiple objects  |
 |----|----|----|
-| Select | Left click | Ctrl + left click | 
-| Unselect single | Double left click | Ctrl + double left click |
-| Unselect all | e | e |
+| Select* | Left click | Ctrl + left click | 
+| Unselect single* | Double left click | Ctrl + double left click |
+| Unselect all* | e | e |
 | Move      | Drag with mouse, you must click on the object  | Drag with mouse, you must click one of the objects |
 | Copy up | w | w |
 | Copy left | a | a |
@@ -23,6 +24,18 @@ Once your rendered object is created you can perform the following operations:
 | Copy right | d | d |
 | Flip x | f | f |
 | Flip y | g | g |
-| Increase Scale | r | n/a |
-| Decrease Scale | t | n/a |
+| Increase scale** | r | n/a |
+| Decrease scale** | t | n/a |
 | Align to grid | q | q |
+| Remove object | delete | delete |
+
+* Those operations are not reversable (more on undo and redo ahead).
+** You can't scale multiple objects at once. Also, if an scale would place the object outside the scene, it will move the object to fit the scene (or fail, if the object would be bigger than the scene itself).
+
+There are also some operations that do not require a selection:
+
+| Operation | Shortcut | Description |
+|----|----|----|
+| Toggle grid | ' | Show/hide the grid. |
+| Undo | z | Undo the last operation done to the rendered object (this just applies to the operations listed here, it doesn't apply to layers or collision, which will be described in the next chapters).
+| Redo | \ | Redo the undone operation. |
