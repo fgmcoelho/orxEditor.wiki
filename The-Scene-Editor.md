@@ -40,3 +40,5 @@ There are also some operations that do not require a selection:
 | Toggle grid | ' | Show/hide the grid. |
 | Undo | z | Undo the last operation done to the rendered object (this just applies to the operations listed here, it doesn't apply to layers or collision, which will be described in the next chapters).
 | Redo | \ | Redo the undone operation. |
+
+The undo and redo operate by using stacks. This means that if you undo an operation "A" and then perform a new operation "B", you won't be able to recover "A" anymore.
