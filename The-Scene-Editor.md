@@ -1,16 +1,16 @@
 ### Drawing Base Objects
 
-Once you have loaded your base objects you can start using the scene editor itself. There are two methods to 
-create a Rendered object from a Base Object.
+Once you have loaded your Base Objects you can start using the scene editor itself. There are two methods to 
+create a Rendered Object from a Base Object.
 
-The first one is to double click on the Base Object (which will select it and load its information to the Object Descriptor), then double click on it again. On the second double click the Rendered Object will be added to the Scene in the lower left corner of your Scene (assuming the object is not bigger than the scene itself, in which case it will be ignored.
+The first one is to double click on a Base Object (which will select it and load its information to the Object Descriptor), then double click on it again. After the second double click a Rendered Object will be added to the Scene in the lower left corner of your Scene (assuming the object is not bigger than the scene itself, in which case it will be ignored).
 
-The second method is to set a shortcut. In order to set a shortcut you need to double click on a Base Object (hence selecting it) and then using the ctrl + a number (1 ~ 9). Once the shortcut is saved, pressing the number key will have the same effect as double clicking the Base Object (thus you need to press the key twice to actually create the Rendered Object). It is important to notice that if you use this method the Rendered Object will be drawn under the mouse cursor, if it is on the scene editor, otherwise it will be drawn on the lower left corner.
+The second method is to set a shortcut. In order to set a shortcut you need to double click on a Base Object (hence selecting it) and then press ctrl + a number key (1 ~ 9). Once the shortcut is set, pressing the number key will have the same effect as double clicking the Base Object (thus you need to press the key twice to actually create the Rendered Object). It is important to notice that if you use this method the Rendered Object will be drawn under the mouse cursor, if it is on the scene editor, otherwise it will be drawn on the lower left corner.
 
-Operating the Scene Editor:
+### Operating the Scene Editor:
 
-Once your rendered object is created you can apply various operations on it. It is important to notice that you can select multiple objects and operate on all of them at once. Another important point is that the editor will not let you place or create objects outside the scene limits, if an operation (such as copy) would place an object ouside the scene, it will fail.
-The operation are the following:
+Once your Rendered Object is created you can apply various operations on it. It is important to notice that you can also select multiple objects and operate on all of them at once. Another important point is that the editor will not let you place or create objects outside the scene limits, if an operation (such as copy) would place an object ouside the scene, it will fail.
+The available operations are:
 
 | Operation | Single object | Multiple objects  |
 |----|----|----|
