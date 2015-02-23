@@ -17,13 +17,13 @@ This picture show an example of a Groups setup. In ORX, the list those groups na
 As expected, the "background" group is the lowest priority one, since we want those objects to be drawn first so that other objects will be drawn over it. The highest priority group is UI, as we want our UI elements to always be visible.
 
 The tools this screen offer are:
-* Creating a new group: write the group name and press the add button (or use the Enter key). You can have up to 16 groups at once and the two groups can't have the same name.
+* Create a new group: write the new group name (it must be unique) in the text input and press the "Add" button (or use the Enter key). You can have up to 16 groups at once.
 
-* Increase a group priority: you can increase a particular group priority by pressing the "+" button on its line.
+* Increase a group priority: you can increase a particular group priority by pressing the "+" button on its description line.
 
-* Decrease a group priority: you can decrease a particular group priority by pressing the "-" button on its line.
+* Decrease a group priority: you can decrease a particular group priority by pressing the "-" button on its description line.
 
-* Remove a group: you can remove a group by clicking the "x" button on its line. You need to confirm this operarion. Keep in mind that this operation IS NOT REVERSABLE. Any Rendered Objects that were formely assigned to the removed group will be automatically set to the "Default" group. One final note is that the "Default" group can't be removed.
+* Remove a group: you can remove a group by clicking the "x" button on its description line. You need to confirm this operation. Keep in mind that this operation IS NOT REVERSABLE. Any Rendered Objects that were formely assigned to the removed group will be automatically set to the "Default" group. One final note is that the "Default" group can't be removed.
 
 Once you finished editing the groups, press the "Done" button to return to the Group Selector screen, the groups list should have been updated.
 
