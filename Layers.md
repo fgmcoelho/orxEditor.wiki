@@ -1,9 +1,38 @@
 ### Introduction
 
-The layer system is used to determine the drawning order of the objects. It is equivalent to the *Group* property of the orxOBJECT struct. It is important to notice that objects that are drawn last will on top of every other objecy, hence they will always be shown.  
+The layer system is used to determine the drawning order of the objects. In ORX they are called groups, so when you enter the layer information of an Rendered Object, it is equivalent to editing the *Group* property of the orxOBJECT struct. It is important to notice that objects that are drawn last will be on top of every other objecy, hence they will always be shown.
 
-### Creating Layers
+To enter the Group Editor you must select a Rendered Object in the Scene Editor, then use the "Edit" button on the Layer column. Here it is shown in the red retangle:
 
-To create layers you must select a Rendered Object in the Scene Editor, then use the "Edit" button on the Group column. 
+![](images/layereditor0.png) 
 
-### Setting Layer to Rendered Objects
+### Creating and Managing Groups
+
+To create new groups you must click on the "Edit groups" button. Here is the screen you should be taken to:
+
+![](images/layereditor1.png)
+
+This picture show an example of a Groups setup. In ORX, the list those groups names (ordered from top to botton) is equivalent to the GroupList property of an orxCAMERA struct. 
+
+As expected, the "background" group is the lowest priority one, since we want those objects to be drawn first so that other objects will be drawn over it. The highest priority group is UI, as we want our UI elements to always be visible.
+
+The tools this screen offer are:
+* Creating a new group: write the group name and press the add button (or use the Enter key). You can have up to 16 groups at once and the two groups can't have the same name.
+
+* Increase a group priority: you can increase a particular group priority by pressing the "+" button on its line.
+
+* Decrease a group priority: you can decrease a particular group priority by pressing the "-" button on its line.
+
+* Remove a group: you can remove a group by clicking the "x" button on its line. You need to confirm this operarion. Keep in mind that this operation IS NOT REVERSABLE. Any Rendered Objects that were formely assigned to the removed group will be automatically set to the "Default" group. One final note is that the "Default" group can't be removed.
+
+Once you finished editing the groups, press the "Done" button to return to the Group Selector screen, the groups list should have been updated.
+
+### Setting a Group to Rendered Objects
+
+In the Group Selector screen you can set a group to the selected object(s). Keep in Mind that you can set a group to multiple objects at once. The process is very similar, but instead of using the option from the Rendered Object descriptor, you use the button with the same name on the Multiple Selection descriptor (which should be automatically set if you created a multiple selection).
+
+![](images/layereditor2.png)
+
+To set a group, you simply click on the desired group. Upon pressing the "Done" button the new group will be assigned to all the objects. If you press the "Cancel" button all the objects will remain their former groups*. It is important to focus that any changes made in the Groups Editor (described in the former section) will still take place even if you pressed the "Cancel" button.
+
+* Assuming the groups were not removed, in which case they will be set to the Default group.
