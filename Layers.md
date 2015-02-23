@@ -35,4 +35,4 @@ In the Group Selector screen you can set a group to the selected object(s). Keep
 
 To set a group, you simply click on the desired group. Upon pressing the "Done" button the new group will be assigned to all the objects. If you press the "Cancel" button all the objects will remain their former groups*. It is important to focus that any changes made in the Groups Editor (described in the former section) will still take place even if you pressed the "Cancel" button.
 
-* Assuming the groups were not removed, in which case they will be set to the Default group.
+\* Assuming the groups were not removed, in which case they will be set to the Default group.
