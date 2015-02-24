@@ -1,6 +1,20 @@
 ### Introduction
 
-The layer system is used to determine the drawning order of the objects. In ORX they are called groups, so when you enter the layer information of an Rendered Object, it is equivalent to editing the *Group* property of the orxOBJECT struct. It is important to notice that objects that are drawn last will be on top of every other objecy, hence they will always be shown.
+The group system is used to determine the drawning order of the objects. When you set the group information of a Rendered Object, it is equivalent to setting the *Group* property of an orxOBJECT. 
+
+The group system works by determing a set of named groups, each having its own unique priority. The rendering order is determined by the object's group priority. Being a member of the lowest priority group means that the object will be drawn first, while being a member  of the highest priority group means that the object will be drawn last.
+
+It is important to notice that objects that are drawn last will be on top of every other object, hence they will always be shown.
+
+Here is an example of a possible groups setting (from lower priority to higher priority):
+* background
+* scenario
+* default
+* ui
+
+As expected, the "background" group is the lowest priority one, since we want those objects to be drawn first so that other objects will be drawn over it. The highest priority group is UI, as we want our UI elements to always be visible.
+
+### Acessing the Group Editor UI
 
 To enter the Group Editor you must select a Rendered Object in the Scene Editor, then use the "Edit" button on the Layer column. Here it is shown in the red retangle:
 
@@ -12,9 +26,7 @@ To create new groups you must click on the "Edit groups" button. Here is the scr
 
 ![](images/layereditor1.png)
 
-This picture show an example of a Groups setup. In ORX, the list those groups names (ordered from top to botton) is equivalent to the GroupList property of an orxCAMERA struct. 
-
-As expected, the "background" group is the lowest priority one, since we want those objects to be drawn first so that other objects will be drawn over it. The highest priority group is UI, as we want our UI elements to always be visible.
+This picture show an example of a Groups setup (the same described in the Introduction). In ORX, the list those groups names (ordered from top to botton) is equivalent to the GroupList property of an orxCAMERA struct. 
 
 The tools this screen offer are:
 * Create a new group: write the new group name (it must be unique) in the text input and press the "Add" button (or use the Enter key). You can have up to 16 groups at once.
