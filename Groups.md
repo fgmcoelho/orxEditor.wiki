@@ -1,6 +1,6 @@
 ### Introduction
 
-The group system is used to determine the drawning order of the objects. When you set the group information of a Rendered Object, it is equivalent to setting the *Group* property of an orxOBJECT. 
+The group system is used to determine the drawning order of the objects. When you set the group information of a Rendered Object, it is equivalent to setting the *Group* property of an orxOBJECT. Every Rendered Object must have a group assigned to it, hence there is one group (named default) that always exist and cannot be removed.
 
 The group system works by determing a set of named groups, each having its own unique priority. The rendering order is determined by the object's group priority. Being a member of the lowest priority group means that the object will be drawn first, while being a member  of the highest priority group means that the object will be drawn last.
 
@@ -12,7 +12,7 @@ Here is an example of a possible groups setting (from lower priority to higher p
 * default
 * ui
 
-As expected, the "background" group is the lowest priority one, since we want those objects to be drawn first so that other objects will be drawn over it. The highest priority group is UI, as we want our UI elements to always be visible.
+As expected, the "background" group is the lowest priority one, since we want other objects to be drawn over it. The highest priority group is UI, as we want our UI elements to be always visible.
 
 ### Acessing the Group Editor UI
 
