@@ -8,7 +8,7 @@
 
 [The Scene Editor](The-Scene-Editor)
 
-[Layers Editor](Layers)
+[Groups Editor](Groups)
 
 [Collision Editor](Collision)
 
