@@ -26,7 +26,7 @@ To create new groups you must click on the "Edit groups" button. Here is the scr
 
 ![](images/layereditor1.png)
 
-This picture show an example of a Groups setup (the same described in the Introduction). In ORX, the list those groups names (ordered from top to botton) is equivalent to the GroupList property of an orxCAMERA struct. 
+This picture show an example of a groups setup (the same described in the Introduction). In ORX, the list of those groups' names\*\* (ordered from top to botton) is equivalent to the GroupList property of an orxCAMERA struct. 
 
 The tools this screen offer are:
 * Create a new group: write the new group name (it must be unique) in the text input and press the "Add" button (or use the Enter key). You can have up to 16 groups at once.
@@ -41,10 +41,12 @@ Once you finished editing the groups, press the "Done" button to return to the G
 
 ### Setting a Group to Rendered Objects
 
-In the Group Selector screen you can set a group to the selected object(s). Keep in Mind that you can set a group to multiple objects at once. The process is very similar, but instead of using the option from the Rendered Object descriptor, you use the button with the same name on the Multiple Selection descriptor (which should be automatically set if you created a multiple selection).
+In the Group Selector screen you can set a group to the selected object(s). You can also set a group for multiple objects at once. The process is very similar, but instead of using the option from the Rendered Object descriptor, you use the button with the same name on the Multiple Selection descriptor (which should be automatically set if you created a multiple selection).
 
 ![](images/layereditor2.png)
 
-To set a group, you simply click on the desired group. Upon pressing the "Done" button the new group will be assigned to all the objects. If you press the "Cancel" button all the objects will remain their former groups*. It is important to focus that any changes made in the Groups Editor (described in the former section) will still take place even if you pressed the "Cancel" button.
+To set a group, you simply click on the desired group. Upon pressing the "Done" button the new group will be assigned to all the objects. If you press the "Cancel" button all the objects will retain their former groups*. It is important to notice that any changes made in the Groups Editor (described in the former section) will still take place even if you pressed the "Cancel" button.
 
 \* Assuming the groups were not removed, in which case they will be set to the Default group.
+
+\* The resulting list in the config would be: background\#scenario\#default\#ui.
