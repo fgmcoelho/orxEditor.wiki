@@ -1,6 +1,6 @@
 ### Introduction
 
-The group system is used to determine the drawning order of the objects. When you set the group information of a Rendered Object, it is equivalent to setting the *Group* property of an orxOBJECT. Every Rendered Object must have a group assigned to it, hence there is one group (named default) that always exist and cannot be removed.
+The group system is used to determine the drawning order of the objects. When you set the group information of a Rendered Object, it is equivalent to setting the *Group* property of an orxOBJECT. Every Rendered Object must have a group assigned to it, hence there is one group (named "default") that always exist and cannot be removed.
 
 The group system works by determing a set of named groups, each having its own unique priority. The rendering order is determined by the object's group priority. Being a member of the lowest priority group means that the object will be drawn first, while being a member  of the highest priority group means that the object will be drawn last.
 
@@ -35,7 +35,7 @@ The tools this screen offer are:
 
 * Decrease a group priority: you can decrease a particular group priority by pressing the "-" button on its description line.
 
-* Remove a group: you can remove a group by clicking the "x" button on its description line. You need to confirm this operation. Keep in mind that this operation IS NOT REVERSABLE. Any Rendered Objects that were formely assigned to the removed group will be automatically set to the "Default" group. One final note is that the "Default" group can't be removed.
+* Remove a group: you can remove a group by clicking the "x" button on its description line. You need to confirm this operation. Keep in mind that this operation IS NOT REVERSABLE. Any Rendered Objects that were formely assigned to the removed group will be automatically set to the "default" group. One final note is that the "default" group can't be removed.
 
 Once you finished editing the groups, press the "Done" button to return to the Group Selector screen, the groups list should have been updated.
 
@@ -47,6 +47,6 @@ In the Group Selector screen you can set a group to the selected object(s). You 
 
 To set a group, you simply click on the desired group. Upon pressing the "Done" button the new group will be assigned to all the objects. If you press the "Cancel" button all the objects will retain their former groups*. It is important to notice that any changes made in the Groups Editor (described in the former section) will still take place even if you pressed the "Cancel" button.
 
-\* Assuming the groups were not removed, in which case they will be set to the Default group.
+\* Assuming the groups were not removed, in which case they will be set to the "default" group.
 
 \*\* The resulting list in the config would be: background\#default\#scenario\#ui.
