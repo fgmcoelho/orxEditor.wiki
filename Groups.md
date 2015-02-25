@@ -49,4 +49,4 @@ To set a group, you simply click on the desired group. Upon pressing the "Done" 
 
 \* Assuming the groups were not removed, in which case they will be set to the Default group.
 
-\* The resulting list in the config would be: background\#default\#scenario\#ui.
+\*\* The resulting list in the config would be: background\#default\#scenario\#ui.
