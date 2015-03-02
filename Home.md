@@ -21,7 +21,7 @@ This is a very primitive version, so it will probably have some bugs and limitat
 - Undo/redo of scale that force the object to the limits of the window is messy.
 - The editor will not warn you about changes on the current scene when you close the window.
 
-* The editor will respect Orx' limits such as objects having at most eight collision parts, sixteen collision flags, eight points on a mesh and sixteen camera groups (since you can't remove the default group that will allow you to create 15 custom groups).
+\* The editor will respect Orx' limits such as objects having at most eight collision parts, sixteen collision flags, eight points on a mesh and sixteen camera groups (since you can't remove the default group that will allow you to create 15 custom groups).
 
 ### Current roadmap:
 With the first alpha release, the commits will focus on fixing bugs and on creating a better UI.
