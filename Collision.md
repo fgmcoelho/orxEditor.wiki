@@ -1,6 +1,8 @@
 ### Introduction
 
-### Creating collision Flags
+Collisions are used to detect contact between two objects. 
+
+### Creating Collision Flags
 
 ### Setting Collision Forms
 
