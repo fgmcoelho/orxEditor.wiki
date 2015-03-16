@@ -34,7 +34,7 @@ Finally, we need to address the collision forms, they are simply the 2D shape of
 ### Setting Collision Information to Objects
 
 To enter the Collision Editor you must select a Rendered Object in the Scene Editor, then use the "Edit Collision" button on the Collision column. Here it is shown in the blue rectangle:
-![](collisioneditor0.png)
+![](images/collisioneditor0.png)
 
 ### Creating Collision Flags
 
