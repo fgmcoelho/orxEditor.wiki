@@ -31,9 +31,14 @@ Finally, we need to address the collision forms, they are simply the 2D shape of
 * Sphere: a collision sphere is a circle, when setting a collision sphere you can determine its center and radius. By default the sphere center will be the center of the texture and the radius will be half of the smaller distance from the center to the texture corners.
 * Mesh: a collision mesh is a convex polygon, when setting a collision mesh you inform up to 8 points that will form a polygon. By default the mesh will form a 4 points rectangle that will cover the whole texture of the RenderedObject.
 
+### Setting Collision Information to Objects
+
+To enter the Collision Editor you must select a Rendered Object in the Scene Editor, then use the "Edit Collision" button on the Collision column. Here it is shown in the blue rectangle:
+![](collisioneditor0.png)
+
 ### Creating Collision Flags
 
 ### Setting Collision Forms
 
-### Setting Collision Information to Objects
+
 
