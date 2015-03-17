@@ -44,7 +44,7 @@ When you open the collision editor module you will see the following UI:
 ![](images/collisioneditor1.png)
 
 The retangles are as follow:
-* Black: Collision form preview. You can scroll using drag and drop or the mouse scrolling whell (use it with shift key pressed to scroll on the y axis).
+* Black: Collision form preview. You can scroll using drag and drop or the mouse scrolling wheel (use it with shift key pressed to scroll on the y axis).
 * Red: Collision body flags, as explained in the introduction.
 * Blue: Collision parts panel. You can use it to select formerly added parts or the "edit" part, that can be edited to add a new part (by using the "Add" button). When viewing an added part the "Add" button will be replaced by a "Delete" button.
 * Green: Flags pannel. In this example all flags were turned off, but you can turn one on by clicking it. As the the description suggests, the left flags are for self flags and the right ones are for check mask.
@@ -70,6 +70,6 @@ Once a form is selected it will assume its default value (as described in the in
 
 ![](images/collisioneditor3.png)
 
-In this screen you can freely drag the white points to shape the form as you want, the shape drawning will automatically update. You can also place the points outside the texture limits (you have twice the size of the texture to work). If the texture is too big to fit the screen you will be able to scroll in the texture using the mouse scrolling wheel (use it with shift to scroll on the y-axis).
+In this screen you can drag the white points to shape the form as you want, the shape drawning will automatically update. You can place the points outside the texture limits (you have twice the size of the texture to work). If the texture is too big to fit the screen you will be able to scroll in the texture using the mouse scrolling wheel (use it with shift to scroll on the y-axis).
 
 If the selected form is a box or a sphere you will only be able to change the position of the existing points, but if it is a mesh you will be able to add or remove points. In order to add a new point you must hold control and perform a double click in the place you want the point to be added. Using the delete key will remove the last point you moved. A mesh must have at least 3 points and at most 8 points.
