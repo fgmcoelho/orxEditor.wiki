@@ -36,11 +36,40 @@ Finally, we need to address the collision forms, they are simply the 2D shape of
 To enter the Collision Editor you must select a Rendered Object in the Scene Editor, then use the "Edit Collision" button on the Collision column. Here it is shown in the blue rectangle:
 ![](images/collisioneditor0.png)
 
+You can edit the collision information of multiple Rendered Objects at the same time, given they all have the same size. In order to do so, you must use the "Edit Collision" button, on the Collision column of a multiple selection.
+
+### Introduction to the UI
+
+When you open the collision editor module you will see the following UI:
+![](images/collisioneditor1.png)
+
+The retangles are as follow:
+* Black: Collision form preview. You can scroll using drag and drop or the mouse scrolling whell (use it with shift key pressed to scroll on the y axis).
+* Red: Collision body flags, as explained in the introduction.
+* Blue: Collision parts panel. You can use it to select formerly added parts or the "edit" part, that can be edited to add a new part (by using the "Add" button). When viewing an added part the "Add" button will be replaced by a "Delete" button.
+* Green: Flags pannel. In this example all flags were turned off, but you can turn one on by clicking it. As the the description suggests, the left flags are for self flags and the right ones are for check mask.
+* White: Part solid flag, as explained in the introduction.
+* Yellow: Collision form options.
+
 ### Creating Collision Flags
 
+In the collision editor screen, press the "Edit Flags" button. This will take you to the Collision flag editor, which is the following:
+![](images/collisioneditor2.png)
 
+In this screen you can enter the name of the new collision flag you want to create in the text input and press the "Add" button - you can also use the enter key. The names must be unique and can have only letters and numbers.
+
+Next to the flag name you can find the "Delete" button that can be used to remove the flag. If you press the button the editor will ask for confirmation and tell you how many objects will be affected. **This operation is not reversable!** Collision parts that had the removed flag active will lose the flag, but their remaing flags - if any - will not be affected.
+
+You can have up to 16 collision flags.
 
 ### Setting Collision Forms
 
+In the collision editor screen, you can select which form the part will have by marking one of the checkboxes under the "Type" description, by default the "box" form is selected. 
 
+Once a form is selected it will assume its default value (as described in the introduction), but you can edit the final form by clicking in the "Edit points" button. This will take you to the following screen:
 
+![](images/collisioneditor3.png)
+
+In this screen you can freely drag the white points to shape the form as you want, the shape drawning will automatically update. You can also place the points outside the texture limits (you have twice the size of the texture to work). If the texture is too big to fit the screen you will be able to scroll in the texture using the mouse scrolling wheel (use it with shift to scroll on the y-axis).
+
+If the selected form is a box or a sphere you will only be able to change the position of the existing points, but if it is a mesh you will be able to add or remove points. In order to add a new point you must hold control and perform a double click in the place you want the point to be added. Using the delete key will remove the last point you moved. A mesh must have at least 3 points and at most 8 points.
