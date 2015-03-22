@@ -12,3 +12,35 @@ This will bring you to a new screen where you can select the desired file to loa
 
 ### Exporting a Scene
 
+Exporting a scene is a bit more complex, as you will need to integrate the generated file with your project. At first you need to export the scene, for which you need to select the "Options" menu in the descriptor and then click the "Export Scene" button.
+
+In this case you will see the following screen:
+
+![](images/sceneoptions0.png)
+
+Now you must use the "Choose" buttons to select the file which the scene will be exported (must be an ini file) and the folder which the assets will be copied to (only the files used in the scene will be copied).
+
+The file created will have a section named [General], this section will have the following options:
+
+* CollisionFlagList = scenario#hero
+* GroupList: A list with the groups that the objects will have, in the order that they need to be added to the orxCamera.
+* ObjectListsNumber: an unsigned integer number, that will describe the number of objects lists that this file will have. Each list may have up to 64 objects.
+* ObjectList_n = A list with the names of the objects in the scene.
+
+Here is an small sample of a code that would load the scene:
+   
+    orxConfig_PushSection("General");
+    orxU32 numberOfLists = orxConfig_GetU32("ObjectListsNumber"), listCounter;
+    for (listCounter = 0; listCounter < numberOfLists; listCounter++){
+        char listName[64];
+        orxString_NPrint(listName, sizeof(listName), "ObjectList_%u", listCounter);
+        orxS32 numberOfObjects = orxConfig_GetListCounter(listName), i;
+        for (i = 0; i < numberOfObjects; ++i){
+                orxSTRING objectName = orxConfig_GetListString(listName, i);
+                orxOBJECT* obj = orxObject_CreateFromConfig(objectName);
+                if(obj == orxNULL){
+                    orxLOG("Error!");
+                }
+        }
+    }
+    orxConfig_PopSection();
