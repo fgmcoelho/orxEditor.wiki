@@ -38,11 +38,11 @@ Here is an small sample of a code that would load the scene (this code will not 
         orxString_NPrint(listName, sizeof(listName), "ObjectList_%u", listCounter);
         orxS32 numberOfObjects = orxConfig_GetListCounter(listName), i;
         for (i = 0; i < numberOfObjects; ++i){
-                orxSTRING objectName = orxConfig_GetListString(listName, i);
-                orxOBJECT* obj = orxObject_CreateFromConfig(objectName);
-                if(obj == orxNULL){
-                    orxLOG("Error!");
-                }
+            orxSTRING objectName = orxConfig_GetListString(listName, i);
+            orxOBJECT* obj = orxObject_CreateFromConfig(objectName);
+            if(obj == orxNULL){
+                orxLOG("Error!");
+            }
         }
     }
     orxConfig_PopSection();
