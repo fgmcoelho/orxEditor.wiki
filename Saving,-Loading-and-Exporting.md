@@ -27,7 +27,7 @@ The file created will have a section named [General], this section will have the
 * ObjectListsNumber: an unsigned integer number, that will describe the number of objects lists that this file will have. Each list may have up to 64 objects.
 * ObjectList_n = A list with the names of the objects in the scene. The "n" refers to the index to the list that will go from 0 up to ObjectListsNumber - 1.
 
-Besides the [General] section, the generated file will have one section for each of objects in the ObjectList_n. For each [ObjectName] section there will be an [ObjectName_Graphic] and, if the object has collision information, there will be an [ObjectName_Body] section and for each part there will be an [ObjectName]_part_n section.
+Besides the [General] section, the generated file will have one section for each of objects in the ObjectList_n. For each [ObjectName] section there will be an [ObjectName_Graphic] and, if the object has collision information, there will be an [ObjectName_Body] section and for each part there will be an [ObjectName_part_n] section.
 
 Here is an small sample of a code that would load the scene (this code will not load the collision flag and the camera groups):
    
