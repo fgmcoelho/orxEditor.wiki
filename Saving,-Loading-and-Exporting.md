@@ -2,7 +2,7 @@
 
 The editor allows you to save your scene in the ".osf" extension (which is an ini file format). In order to save the scene you must select the "Options" menu in the descriptor and then click on the "Save Scene" button.
 
-This will bring you to a new screen where you must select the desired folder and then enter the desired name in the text input, if the file already exists, you can select it by double clicking (double clicking again will confirm the file selection). If you entered the name in the text input the ".osf" extension will be automatically added - if needed - and you must press the "Done" button to finish. 
+This will bring you to a new screen where you must select the desired folder and then enter the desired name in the text input. If the file already exists, you can select it by double clicking (double clicking again will confirm the file selection). If you entered the name in the text input, the ".osf" extension will be automatically added - if needed. You must click on the "Done" button to finish. 
 
 ### Loading a Scene
 
@@ -27,9 +27,9 @@ The file created will have a section named [General], this section will have the
 * ObjectListsNumber: an unsigned integer number, that will describe the number of objects lists that this file will have. Each list may have up to 64 objects.
 * ObjectList_n = A list with the names of the objects in the scene. The "n" refers to the index to the list that will go from 0 up to ObjectListsNumber - 1.
 
-Besides the [General] section, the generated file will have one section for each of objects in the ObjectList_n. For each [ObjectName] section there will be an [ObjectName_Graphic] and, if the object has collision information, there will be an [ObjectName_Body] section and for each part there will be an [ObjectName_part_n] section.
+Besides the [General] section, the generated file will have one section for each of objects in the ObjectList_n. For each [ObjectName] section there will be an [ObjectName_Graphic] and, if the object has collision information, there will be an [ObjectName_Body] section. For each part there will be an [ObjectName_part_n] section.
 
-Here is an small sample of a code that would load the scene (this code will not load the collision flag and the camera groups):
+Here is a small sample of code that would load the scene (this code will not load the collision flag and the camera groups):
    
     orxConfig_PushSection("General");
     orxU32 numberOfLists = orxConfig_GetU32("ObjectListsNumber"), listCounter;
