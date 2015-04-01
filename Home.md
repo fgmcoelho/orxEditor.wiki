@@ -15,7 +15,6 @@ This is a very primitive version, so it will probably have some bugs and limitat
 
 ### Current limitations*:
 - You can not delete the "Default" camera group.
-- The editor allows you to create non convex mesh, but they won't work properly.
 - The option to export a color to alpha is not implemented yet.
 - Scale can only be applied to a single object.
 - Undo/redo of scale that force the object to the limits of the window is messy.
