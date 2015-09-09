@@ -1,3 +1,5 @@
+NOTICE: The documentation is deprecated. It is currently being updated.
+
 ### Saving a Scene
 
 The editor allows you to save your scene in the ".osf" extension (which is an ini file format). In order to save the scene you must select the "Options" menu in the descriptor and then click on the "Save Scene" button.
