@@ -1,3 +1,5 @@
+NOTICE: The documentation is deprecated. It is currently being updated.
+
 ### Managing assets:
 
 To load more assets on the editor, place them in the 'tiles' folder (currently only PNG files are supported). The files in the opf format are ini files containing the atlas of your assets.
