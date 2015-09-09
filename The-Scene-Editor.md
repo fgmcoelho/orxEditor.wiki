@@ -1,3 +1,5 @@
+NOTICE: The documentation is deprecated. It is currently being updated.
+
 ### Creating Rendered Objects from Base Objects
 
 Once you have loaded your Base Objects you can start using the scene editor itself. There are two methods to 

@@ -1,3 +1,5 @@
+NOTICE: The documentation is deprecated. It is currently being updated.
+
 ### Introduction
 
 The group system is used to determine the drawing order of the objects. When you set the group information of a Rendered Object, it is equivalent to setting the *Group* property of an orxOBJECT. Every Rendered Object must have a group assigned to it, hence there is one group (named "default") that will always exist and cannot be removed.
