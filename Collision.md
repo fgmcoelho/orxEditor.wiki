@@ -1,3 +1,5 @@
+NOTICE: The documentation is deprecated. It is currently being updated.
+
 ### Introduction
 
 The collision system is used to detect contact between two or more objects. When you set the collision information of a Rendered Object, it is equivalent to setting the _Body_ property of an orxOBJECT.
