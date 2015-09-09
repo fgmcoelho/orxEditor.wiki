@@ -1,5 +1,3 @@
-NOTICE: The documentation is deprecated. It is currently being updated.
-
 ### Introduction:
 
 The editor tries to keep some consistency between its multiple UI elements. There are quite a few patterns that you should be able to recognize:
