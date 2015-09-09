@@ -12,8 +12,10 @@ This is a very primitive version, so it will probably have some bugs and limitat
 - Camera group editor that allows you to add, remove, configure and set layer groups.
 - Resource manager that allows you to create atlas for your sprites.
 - File manager that allows you to save, load and export scenes.
+- Orx based preview program.
+- Minimap features that allows you to preview the changes and scroll to a certain point of the scene.
 
-### Current limitations*:
+### Current limitations\*:
 - You can not delete the "Default" camera group.
 - The option to export a color to alpha is not implemented yet.
 - Scale can only be applied to a single object.
@@ -23,4 +25,13 @@ This is a very primitive version, so it will probably have some bugs and limitat
 \* The editor will respect Orx' limits such as objects having at most eight collision parts, sixteen collision flags, eight points on a mesh and sixteen camera groups (since you can't remove the default group that will allow you to create 15 custom groups).
 
 ### Current roadmap:
+
+The next goals are:
+- Add a zoom feature to the resource loader, collision editor and scene.
+- Add a reparent-to function, where a rendered object would become the child of another.
+- Add the option to change the rendered object name and color.
+- Add the animation editor.
+- Allow the user to reuse an sprite template.
+
+### Reached roadmap goals:
 With the first alpha release, the commits will focus on fixing bugs and on creating a better UI.
