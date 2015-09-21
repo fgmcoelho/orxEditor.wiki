@@ -17,7 +17,7 @@ In the size mode you can enter four attributes: size on x, size on y, skip on x 
 In The divisions mode you can enter two attributes division on x and on divisions on y. Those attributes will determine how many columns and rows - respectively - the grid is going to have. 
 After you determined the attributes of your grid, click the "Split" button.
 
-![](images/resourcemanager3.png)
+![](images/resourcemanager2.png)
 
 Once the grid is defined, will be able to create a selection. In the context of this tutorial we define a selection as a set of tiles that you can use to create one or many objects.
 You can create a selection by clicking and holding the mouse over a tile (this will change the color of the tile in the grid to red) and then dragging the mouse until the final tile. Repeating the process will remove the former selection and create a new one.
