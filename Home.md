@@ -27,11 +27,12 @@ This is a very primitive version, so it will probably have some bugs and limitat
 ### Current roadmap:
 
 The next goals are:
-- Add a zoom feature to the resource loader, collision editor and scene.
+
 - Add a reparent-to function, where a rendered object would become the child of another.
 - Add the option to change the rendered object name and color.
 - Add the animation editor.
 - Allow the user to reuse an sprite template.
 
 ### Reached roadmap goals:
-With the first alpha release, the commits will focus on fixing bugs and on creating a better UI.
+- Add a zoom feature to the resource loader, collision editor.
+- Better UI.
