@@ -2,7 +2,7 @@
 
 Once you have loaded your Base Objects you can start using the scene editor itself. There are a few methods to create a Rendered Object from a Base Object.
 
-The first thing to do is select a Base Object. To do that you either click on the desired Base Object or you can hold the Ctrl key and use the mouse scroll. If the base object has an atlas you can expand or collapse it by clicking the scroll button.
+The first thing to do is select a Base Object. To do that you either click on the desired Base Object or you can hold the Ctrl key and use the mouse scroll or the up and down keys. If the base object has an atlas you can expand or collapse it by clicking the scroll button or the left and right keys.
 
 To create a Rendered Object you can it click on an already selected Base Object or click on the "Draw" button on the Object Descriptor, in those two cases, the Rendered Object will be added to the Scene in the lower left corner of your Scene. Alternatively, you can use the spacebar key to create the selected object, the main difference is that in this case, if possible, the object will be created under the mouse position (if the mouse is not placed in the scene, it will have the same behavior of the other methods).
 
