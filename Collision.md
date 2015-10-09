@@ -1,5 +1,3 @@
-NOTICE: The documentation is deprecated. It is currently being updated.
-
 ### Introduction
 
 The collision system is used to detect contact between two or more objects. When you set the collision information of a Rendered Object, it is equivalent to setting the _Body_ property of an orxOBJECT.
@@ -72,8 +70,12 @@ Once a form is selected it will assume its default value (as described in the in
 
 ![](images/collisioneditor3.png)
 
-In this screen you can drag the white points to shape the form as you want, the shape drawing will automatically update. You can place the points outside the texture limits (you have twice the size of the texture to work). If the texture is too big to fit the screen you will be able to scroll in the texture using the mouse scrolling wheel (use it with shift to scroll on the y-axis).
+In this screen you can drag the white points to shape the form as you want, the shape drawing will automatically update. You can place the points outside the texture limits (you have twice the size of the texture to work). If the texture is too big to fit the screen you will be able to scroll in the texture using the mouse right button.
 
-If the selected form is a box or a sphere you will only be able to change the position of the existing points. But if it is a mesh you will be able to add or remove points. In order to add a new point you must hold control and perform a double click in the place you want the point to be added. Using the delete key will remove the last point you moved. A mesh must have at least 3 points and at most 8 points. If the created mesh is not a [Convex Polygon](http://en.wikipedia.org/wiki/Convex_and_concave_polygons) (which is not supported by ORX) the form color will change to red.
+If the selected form is a box or a sphere you will only be able to change the position of the existing points. But if it is a mesh you will also be able to add or remove points. 
 
-Finally, you can move the whole form (all the points) by holding the control key. You can also move all points, keeping the ratio, by using the right button.
+In order to add a new point you must hold control and perform a double click in the place you want the point to be added. Using the delete key will remove the last point you moved. A mesh must have at least 3 points and at most 8 points. If the created mesh is not a [Convex Polygon](http://en.wikipedia.org/wiki/Convex_and_concave_polygons) (which is not supported by ORX) the form color will change to red and you won't be able to finish the edition.
+
+The editor also offer a few tools to make the form edition easier. You can zoom the image by using the "Zoom +" button (or "a" key) and the "Zoom -" button (or "s" key). You can move all the points by holding the control key or the shift key, in which case you will keep the form ratio.
+
+When you finish editing the form you can press the "Done" button to save your work or the "Cancel" button (or the "ESC" key) if you wish to discard the changes.
