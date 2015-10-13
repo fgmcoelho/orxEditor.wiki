@@ -1,20 +1,24 @@
-NOTICE: The documentation is deprecated. It is currently being updated.
+### The options menu
+
+In order to open the options menu you need to press the "ESC" key, while in the main module screen.
+
+![](images/sceneoptions1.png)
 
 ### Saving a Scene
 
-The editor allows you to save your scene in the ".osf" extension (which is an ini file format). In order to save the scene you must select the "Options" menu in the descriptor and then click on the "Save Scene" button.
+The editor allows you to save your scene in the ".osf" extension (which is an ini file format). In order to save the scene you must open the options menu and then click on the "Save Scene" button.
 
 This will bring you to a new screen where you must select the desired folder and then enter the desired name in the text input. If the file already exists, you can select it by double clicking (double clicking again will confirm the file selection). If you entered the name in the text input, the ".osf" extension will be automatically added - if needed. You must click on the "Done" button to finish. 
 
 ### Loading a Scene
 
-In order to load the scene you must select the "Options" menu in the descriptor and then click on the "Load Scene" button.
+In order to load the scene you must open the options menu and then click on the "Load Scene" button.
 
 This will bring you to a new screen where you can select the desired file to load. Just like in the saving procedure, you may enter the name of the desired file in the input or double click an existing file. Once the file name is filled, you may press the "Done" button or double click the existing file to load it.
 
 ### Exporting a Scene
 
-Exporting a scene is a bit more complex, as you will need to integrate the generated file with your project. At first you need to export the scene, for which you need to select the "Options" menu in the descriptor and then click the "Export Scene" button.
+Exporting a scene is a bit more complex, as you will need to integrate the generated file with your project. At first you need to export the scene, for which you need to open the options menu and then click the "Export Scene" button.
 
 In this case you will see the following screen:
 
