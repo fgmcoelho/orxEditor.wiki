@@ -1,10 +1,8 @@
-NOTICE: The documentation is deprecated. It is currently being updated.
-
 ### Introduction
 
 The group system is used to determine the drawing order of the objects. When you set the group information of a Rendered Object, it is equivalent to setting the *Group* property of an orxOBJECT. Every Rendered Object must have a group assigned to it, hence there is one group (named "default") that will always exist and cannot be removed.
 
-The group system works by determing a set of named groups, each having its own unique priority. The rendering order is determined by the object's group priority. Being a member of the lowest priority group means that the object will be drawn first, while being a member  of the highest priority group means that the object will be drawn last.
+The group system works by determining a set of named groups, each having its own unique priority. The rendering order is determined by the object's group priority. Being a member of the lowest priority group means that the object will be drawn first, while being a member  of the highest priority group means that the object will be drawn last.
 
 It is important to notice that objects which are drawn last will be on top of every other object, hence they will always be shown.
 
@@ -33,11 +31,11 @@ This picture shows an example of a groups setup (the same described in the Intro
 The available functions on this screen:
 * Create a new group: write the new group name (it must be unique) in the text input and press the "Add" button (or use the Enter key). You can have up to 16 groups at once.
 
-* Increase a group priority: you can increase a particular group priority by pressing the "+" button on its description line.
+* Increase a group priority: you can increase a particular group priority by pressing the "+Priority" button on its description line.
 
-* Decrease a group priority: you can decrease a particular group priority by pressing the "-" button on its description line.
+* Decrease a group priority: you can decrease a particular group priority by pressing the "-Priority" button on its description line.
 
-* Remove a group: you can remove a group by clicking the "x" button on its description line. You need to confirm this operation. Keep in mind that this operation IS NOT REVERSABLE. Any Rendered Objects that were formerly assigned to the removed group will be automatically set to the "default" group. One final note is that the "default" group can't be removed.
+* Remove a group: you can remove a group by clicking the "Remove" button on its description line. You need to confirm this operation. Keep in mind that this operation IS NOT REVERSABLE. Any Rendered Objects that were formerly assigned to the removed group will be automatically set to the "default" group. One final note is that the "default" group can't be removed.
 
 Once you finished editing the groups, press the "Done" button to return to the Group Selector screen. The groups list should have been updated.
 
@@ -48,6 +46,8 @@ In the Group Selector screen you can set a group to the selected object(s). You 
 ![](images/layereditor2.png)
 
 To set a group, you simply click on the desired group. Upon pressing the "Done" button the new group will be assigned to all the objects. If you press the "Cancel" button all the objects will retain their former groups*. It is important to notice that any changes made in the Groups Editor (described in the former section) will still take place even if you pressed the "Cancel" button.
+
+Also, you can decrease or increase one group priority of one or more Rendered Objects by using the "Group down" button (or the Page Down key) and "Group up" button (or the Page Up key), respectively. For example, if you had groups described in the Introduction, and a Rendered Object with the "default" group, pressing page up would change its group to "ui", while pressing page down would change it to "scenario".
 
 \* Assuming the groups were not removed, in which case they will be set to the "default" group.
 
