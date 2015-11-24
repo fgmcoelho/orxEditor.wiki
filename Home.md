@@ -27,12 +27,12 @@ This is a very primitive version, so it will probably have some bugs and limitat
 ### Current roadmap:
 
 The next goals are:
-
-- Add a reparent-to function, where a rendered object would become the child of another.
+- Add a multiple objects selector.
 - Add the option to change the rendered object name and color.
 - Add the animation editor.
 - Allow the user to reuse an sprite template.
 
 ### Reached roadmap goals:
+- Add a reparent-to function, where a rendered object would become the child of another.
 - Add a zoom feature to the resource loader, collision editor.
 - Better UI.
