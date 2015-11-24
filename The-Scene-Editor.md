@@ -1,3 +1,5 @@
+Warning: This file is a little outdated because it doesn't cover the ability to merge objects.
+
 ### Creating Rendered Objects from Base Objects
 
 Once you have loaded your Base Objects you can start using the scene editor itself. There are a few methods to create a Rendered Object from a Base Object.
