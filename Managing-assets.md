@@ -4,7 +4,7 @@ When you open the editor, you can see your assets on the left menu. You can clic
 
 ![](images/resourcemanager1.png)
 
-To load more assets on the editor, place them in the 'tiles' folder, currently only PNG and opf\* files are supported. You can place new files in the tiles folder while the editor is running (they must have an unique filename) or drag and drop the files on the editor (windows only feature).
+To load more assets on the editor, place them in the 'tiles' folder, currently only PNG and opf\* files are supported. You can place new files in the tiles folder while the editor is running (they must have an unique filename) or drag and drop the files on the editor.
 
 Finally, in the Object Descriptor you will be able to find a "Draw" button (which will be explained in a further chapter) and a "Resource Loader" button (blue rectangle). Clicking this button will take you to the resource manager.
 
