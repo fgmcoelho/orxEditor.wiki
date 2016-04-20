@@ -1,4 +1,4 @@
-Warning: This file is a little outdated because it doesn't cover the ability to merge objects.
+**Outdated warning: information of this document is not 100% up to date, I am working on getting it updated. All the information here is still valid, but some new features are missing.**
 
 ### Creating Rendered Objects from Base Objects
 
