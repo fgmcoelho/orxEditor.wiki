@@ -1,3 +1,5 @@
+**Outdated warning: information of this document is not 100% up to date, I am working on getting it updated. **
+
 ### Introduction:
 
 The editor tries to keep some consistency between its multiple UI elements. There are quite a few patterns that you should be able to recognize:
