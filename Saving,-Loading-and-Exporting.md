@@ -1,3 +1,5 @@
+**Outdated warning: information of this document is not 100% up to date, I am working on getting it updated. All the information here is still valid, but some new features are missing.**
+
 ### The options menu
 
 In order to open the options menu you need to press the "ESC" key, while in the main module screen.
