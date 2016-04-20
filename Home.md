@@ -2,7 +2,7 @@
 
 OrxEditor is an WYSIWYG scene editor that allows you to create complex scenes and export them to an Orx Engine friendly format.
 
-This is a very primitive version, so it will probably have some bugs and limitations that will be fixed as the editor evolves.
+This is a beta version, so it will probably have some bugs and limitations that will be fixed as the editor evolves.
 
 ### Current features:
 - Visual editor that allows visual object placement, including multiple objects.
@@ -28,6 +28,9 @@ This is a very primitive version, so it will probably have some bugs and limitat
 
 The next goals are:
 - Add the option to change the rendered object name and color.
+- Add the camera config and placement options.
+- Add a timeline module.
+- Improve the scene rendering performance.
 
 ### Reached roadmap goals:
 - Add a reparent-to function, where a rendered object would become the child of another.
