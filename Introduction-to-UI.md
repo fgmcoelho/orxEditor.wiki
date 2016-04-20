@@ -1,4 +1,4 @@
-**Outdated warning: information of this document is not 100% up to date, I am working on getting it updated. **
+**Outdated warning: information of this document is not 100% up to date, I am working on getting it updated.**
 
 ### Introduction:
 
