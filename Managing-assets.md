@@ -1,3 +1,5 @@
+**Outdated warning: information of this document is not 100% up to date, I am working on getting it updated. All the information here is still valid, but some new features are missing.**
+
 ### Managing assets:
 
 When you open the editor, you can see your assets on the left menu. You can click on an asset (red rectangle) to load its information under the "Object Descriptor". If you have created an atlas for your asset (explained bellow), you will also have an expand button next to it (yellow rectangle).
